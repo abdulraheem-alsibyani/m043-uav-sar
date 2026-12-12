@@ -1,0 +1,18 @@
+# secrets
+aes.key
+*.key
+# run output
+logs/
+recordings/
+runs/
+__pycache__/
+*.pcap
+.DS_Store
+
+# local environment
+.venv/
+
+# large media and stock model weights
+*.mp4
+*.h264
+*.pt
