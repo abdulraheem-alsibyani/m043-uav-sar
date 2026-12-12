@@ -1,0 +1,9 @@
+Thu Nov  5 08:43:41 PM +03 2026
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+From 192.168.0.1 icmp_seq=1 Destination Net Unreachable
+From 192.168.0.1 icmp_seq=2 Destination Net Unreachable
+From 192.168.0.1 icmp_seq=3 Destination Net Unreachable
+
+--- 8.8.8.8 ping statistics ---
+3 packets transmitted, 0 received, +3 errors, 100% packet loss, time 2004ms
+
