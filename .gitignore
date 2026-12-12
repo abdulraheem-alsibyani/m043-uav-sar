@@ -21,3 +21,4 @@ calibration.json
 
 # published bench evidence
 !/evidence/*/logs/
+!/evidence/pcap/*.pcap
