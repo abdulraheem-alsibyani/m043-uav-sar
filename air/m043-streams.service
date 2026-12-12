@@ -1,0 +1,16 @@
+[Unit]
+Description=M043 drone video streams (RGB + thermal, AES-256)
+After=NetworkManager.service
+Wants=NetworkManager.service
+
+[Service]
+User=team043
+ExecStartPre=/bin/sleep 5
+ExecStart=/home/team043/start_streams.sh 10.42.0.50 aes
+Restart=always
+RestartSec=3
+KillSignal=SIGINT
+TimeoutStopSec=8
+
+[Install]
+WantedBy=multi-user.target
