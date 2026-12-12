@@ -38,6 +38,7 @@ import numpy as np
 from ultralytics import YOLO
 
 # ---------------- configuration ----------------
+VERSION = "3.1.0"
 HERE = os.path.dirname(os.path.abspath(__file__))
 CALIB_FILE = os.path.join(HERE, "calibration.json")  # per-unit RGB/thermal alignment offset
 RGB_URL = "udp://0.0.0.0:5000?overrun_nonfatal=1&fifo_size=5000000&buffer_size=4194304"
@@ -965,7 +966,7 @@ def main():
         raise SystemExit(f"model not found: {model_path}")
 
     log = Log()
-    log.event(f"start; alignment {load_calibration()}; model {os.path.basename(model_path)} classes {classes} conf {CONF}; "
+    log.event(f"start gs.py v{VERSION}; alignment {load_calibration()}; model {os.path.basename(model_path)} classes {classes} conf {CONF}; "
               f"thermal rotate {THM_ROTATE is not None}; thermal FOV covers {FX:.3f} x {FY:.3f} of the RGB frame")
     board = Board(log, model_path, args.mission_min)
 
