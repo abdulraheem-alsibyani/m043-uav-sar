@@ -1,0 +1,12 @@
+[
+  {"id": "C1", "owner": "AE", "title": "Maximum takeoff weight within 10 kg", "status": "pending", "evidence": ""},
+  {"id": "C2", "owner": "AE", "title": "Flights only in approved open areas, max 120 m AGL", "status": "pending", "evidence": ""},
+  {"id": "C4", "owner": "ME", "title": "Structure withstands 40 N impact without permanent deformation", "status": "pending", "evidence": ""},
+  {"id": "C5", "owner": "AE", "title": "No flight directly over crowds or dense residential areas", "status": "pending", "evidence": ""},
+  {"id": "S1", "owner": "AE", "title": "Hover endurance of at least 12 min at mission payload", "status": "pending", "evidence": ""},
+  {"id": "S2", "owner": "AE", "title": "Useful payload of at least 300 g for the sensing package", "status": "pending", "evidence": ""},
+  {"id": "S3", "owner": "ME", "title": "Structural safety factor of at least 1.5", "status": "pending", "evidence": ""},
+  {"id": "S8", "owner": "ME", "title": "Strain of primary structure at most 3 %", "status": "pending", "evidence": ""},
+  {"id": "S10", "owner": "ME", "title": "Camera mount cuts transmitted vibration by at least 50 %", "status": "pending", "evidence": ""},
+  {"id": "IS4", "owner": "AE, ICS, ME", "title": "Link range (25 km struck by the team; revised wording pending)", "status": "pending", "evidence": ""}
+]

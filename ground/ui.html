@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M043 Ground Station</title>
+<style>
+  /* Self-contained: no fonts or scripts from the internet (Constraint 3).
+     Two tones only: navy and ivory. Softer shades are ivory at lower opacity. */
+  :root {
+    --navy: #0f1b2d;
+    --ivory: #ede6da;
+    --soft: rgba(237, 230, 218, .62);
+    --line: rgba(237, 230, 218, .16);
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--navy); color: var(--ivory); font: 15px/1.5 var(--sans); }
+
+  header { position: sticky; top: 0; z-index: 2; background: var(--navy); display: flex; align-items: baseline;
+           gap: 18px; padding: 22px 32px 18px; border-bottom: 1px solid var(--line); }
+  header h1 { margin: 0; font: 400 28px/1.1 var(--serif); letter-spacing: .2px; }
+  header .sub { color: var(--soft); font-size: 14px; flex: 1; }
+  .fps { display: flex; gap: 22px; color: var(--soft); font-size: 14px; font-variant-numeric: tabular-nums; }
+  .fps b { color: var(--ivory); font: 400 22px/1 var(--serif); font-variant-numeric: tabular-nums lining-nums; margin-right: 4px; }
+  .clock { font: 400 34px/1 var(--serif); font-variant-numeric: tabular-nums lining-nums; letter-spacing: .5px; margin-left: 12px; }
+
+  .alert { display: none; padding: 12px 32px; background: var(--ivory); color: var(--navy);
+           font: 600 17px/1.2 var(--serif); letter-spacing: .3px; }
+  .alert.on { display: block; }
+  .down { display: none; padding: 10px 32px; color: var(--soft); font-size: 13px; border-bottom: 1px solid var(--line); }
+  .down.on { display: block; }
+
+  main { display: grid; grid-template-columns: minmax(380px, 46%) 1fr; gap: 36px; padding: 28px 32px 40px; align-items: start; }
+  figure { margin: 0; }
+  .video { background: var(--navy); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; min-height: 200px; }
+  .video img { width: 100%; height: auto; max-height: 74vh; object-fit: contain; display: block; }
+  figcaption { display: flex; justify-content: space-around; color: var(--soft); font-size: 13px; margin-top: 10px; }
+  .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 18px; }
+  .controls .gap { flex: 1; }
+  .ctl, .act { font: 13px var(--sans); color: var(--ivory); background: transparent; border: 1px solid var(--line);
+               border-radius: 999px; padding: 6px 14px; cursor: pointer; }
+  .ctl:hover, .act:hover:not(:disabled), .ctl.rec.on { background: var(--ivory); color: var(--navy); border-color: var(--ivory); }
+  .ctl:focus-visible, .act:focus-visible { outline: 2px solid var(--ivory); outline-offset: 2px; }
+  .act:disabled { opacity: .5; cursor: progress; }
+  .nudge { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+  .nudge button { font: 14px var(--sans); color: var(--ivory); background: transparent; border: 0; width: 32px; padding: 5px 0; cursor: pointer; }
+  .nudge button + button { border-left: 1px solid var(--line); }
+  .nudge button:hover { background: var(--ivory); color: var(--navy); }
+  .nudge button:focus-visible { outline: 2px solid var(--ivory); outline-offset: -2px; }
+  .meta { display: flex; justify-content: space-between; gap: 12px; color: var(--soft); font-size: 13px; margin-top: 12px; min-height: 20px; }
+  .model b { color: var(--ivory); font-weight: 500; }
+
+  .specs { list-style: none; margin: 0; padding: 0; }
+  .spec { display: grid; grid-template-columns: 52px 1fr; gap: 4px 14px; padding: 16px 0; border-top: 1px solid var(--line); }
+  .spec:last-child { border-bottom: 1px solid var(--line); }
+  .sid { color: var(--soft); font-size: 13px; padding-top: 4px; }
+  .title { grid-column: 2; margin: 0; font: 400 20px/1.25 var(--serif); }
+  .head { grid-column: 2; margin: 0; color: var(--soft); font-size: 14.5px; font-variant-numeric: tabular-nums; }
+  .bar { grid-column: 2; height: 2px; background: var(--line); overflow: hidden; display: none; margin-top: 6px; }
+  .bar i { display: block; height: 100%; width: 0; background: var(--ivory); transition: width .6s ease; }
+  .act { grid-column: 2; justify-self: start; margin-top: 8px; }
+
+  @media (max-width: 1000px) {
+    header { flex-wrap: wrap; padding: 16px; }
+    header .sub { flex-basis: 100%; order: 3; }
+    .fps { order: 4; }
+    .clock { font-size: 26px; margin-left: auto; }
+    main { grid-template-columns: 1fr; gap: 24px; padding: 20px 16px 32px; }
+    .alert, .down { padding-left: 16px; padding-right: 16px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .bar i { transition: none; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>M043 Ground Station</h1>
+  <span class="sub">Search and rescue, RGB and thermal</span>
+  <div class="fps"><span><b id="fps-rgb">--</b>fps RGB</span><span><b id="fps-thm">--</b>fps thermal</span></div>
+  <div class="clock" id="clock" title="Film this clock with the RGB camera to measure latency">--:--:--.---</div>
+</header>
+<div class="alert" id="alert" role="status">Person confirmed</div>
+<div class="down" id="down">The ground station is not responding. Check that gs.py is running.</div>
+
+<main>
+  <figure>
+    <div class="video"><img id="video" src="/video.mjpg" alt="Live RGB and thermal views"></div>
+    <figcaption><span>Visible</span><span>Thermal</span></figcaption>
+    <div class="controls">
+      <button class="ctl rec" id="rec" title="Record paired frames for training (R)">Record</button>
+      <button class="ctl" id="mark" title="Log a marker in the event log (M)">Mark</button>
+      <span class="nudge" title="Nudge thermal alignment (W A S D)">
+        <button data-dx="-5" data-dy="0" aria-label="Thermal left">&larr;</button>
+        <button data-dx="5" data-dy="0" aria-label="Thermal right">&rarr;</button>
+        <button data-dx="0" data-dy="-5" aria-label="Thermal up">&uarr;</button>
+        <button data-dx="0" data-dy="5" aria-label="Thermal down">&darr;</button>
+      </span>
+      <span class="gap"></span>
+      <button class="ctl" id="snap" title="Save every result to logs/">Save evidence</button>
+    </div>
+    <div class="meta"><span class="model" id="model"></span><span id="toast"></span></div>
+  </figure>
+  <ul class="specs" id="specs"></ul>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
+
+(function tick() {
+  const d = new Date(), p = (n, w = 2) => String(n).padStart(w, "0");
+  $("clock").textContent = `${p(d.getHours())}:${p(d.getMinutes())}:${p(d.getSeconds())}.${p(d.getMilliseconds(), 3)}`;
+  requestAnimationFrame(tick);
+})();
+$("video").onerror = () => setTimeout(() => { $("video").src = "/video.mjpg?" + Date.now(); }, 2000);
+
+const post = (body) => fetch("/api/action", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }).then(r => r.json());
+const act = (a) => post({ action: a });
+const HIDDEN = new Set(["IS1", "S4"]);  // not shown on this board
+function toast(msg) { $("toast").textContent = msg; clearTimeout(toast.t); toast.t = setTimeout(() => $("toast").textContent = "", 5000); }
+const record = () => act("record");
+const mark = () => { act("mark"); toast("Marker logged"); };
+const nudge = (dx, dy) => post({ action: "align", dx, dy });
+$("rec").onclick = record;
+$("mark").onclick = mark;
+$("snap").onclick = async () => { const r = await act("snapshot"); toast(r.saved ? "Evidence saved to " + r.saved.split("/").slice(-2).join("/") : "Could not save"); };
+document.querySelectorAll(".nudge button").forEach(b => b.onclick = () => nudge(+b.dataset.dx, +b.dataset.dy));
+document.addEventListener("keydown", (e) => {
+  if (e.target.tagName === "INPUT" || e.metaKey || e.ctrlKey || e.altKey) return;
+  const k = e.key.toLowerCase();
+  if (k === "r") record();
+  else if (k === "m") mark();
+  else if (k === "w") nudge(0, -5);
+  else if (k === "s") nudge(0, 5);
+  else if (k === "a") nudge(-5, 0);
+  else if (k === "d") nudge(5, 0);
+});
+const rows = {};
+
+function render(sp) {
+  if (HIDDEN.has(sp.id)) return;
+  let r = rows[sp.id];
+  if (!r) {
+    r = rows[sp.id] = el("li", "spec");
+    const bar = el("div", "bar"); bar.append(el("i"));
+    r.append(el("span", "sid", sp.label ?? sp.id), el("h2", "title", sp.title), el("p", "head"), bar);
+    (sp.actions || []).forEach(a => { const b = el("button", "act", a.label); b.dataset.a = a.id; b.onclick = () => act(a.id); r.append(b); });
+    $("specs").append(r);
+  }
+  r.querySelector(".head").textContent = sp.headline;
+  const bar = r.querySelector(".bar");
+  bar.style.display = sp.progress != null ? "block" : "none";
+  if (sp.progress != null) bar.firstChild.style.width = (sp.progress * 100) + "%";
+  (sp.actions || []).forEach(a => {
+    const b = r.querySelector(`button[data-a="${a.id}"]`);
+    if (b) { b.textContent = a.busy ? "Running" : a.label; b.disabled = !!a.busy; }
+  });
+}
+
+async function poll() {
+  try {
+    const s = await (await fetch("/api/status", { cache: "no-store" })).json();
+    $("down").classList.remove("on");
+    $("alert").classList.toggle("on", !!s.alert);
+    $("fps-rgb").textContent = (s.links.rgb ? s.links.rgb_fps : 0).toFixed(1);
+    $("fps-thm").textContent = (s.links.thm ? s.links.thm_fps : 0).toFixed(1);
+    const m = $("model"); const al = el("span", null, `Alignment ${s.align[0]}, ${s.align[1]}`); al.style.marginLeft = "16px";
+    m.replaceChildren("Detector ", el("b", null, s.model), al);
+    const rec = $("rec"); rec.classList.toggle("on", s.recording);
+    rec.textContent = s.recording ? `Recording ${s.rec_n}` : "Record";
+    s.specs.forEach(render);
+  } catch (e) { $("down").classList.add("on"); }
+  setTimeout(poll, 500);
+}
+poll();
+</script>
+</body>
+</html>
