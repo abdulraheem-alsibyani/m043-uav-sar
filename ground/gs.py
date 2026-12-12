@@ -39,6 +39,7 @@ from ultralytics import YOLO
 
 # ---------------- configuration ----------------
 HERE = os.path.dirname(os.path.abspath(__file__))
+CALIB_FILE = os.path.join(HERE, "calibration.json")  # per-unit RGB/thermal alignment offset
 RGB_URL = "udp://0.0.0.0:5000?overrun_nonfatal=1&fifo_size=5000000&buffer_size=4194304"
 THM_URL = "udp://0.0.0.0:5001?overrun_nonfatal=1&fifo_size=5000000&buffer_size=4194304"
 TEMP_PORT = 5002                     # Pi SoC temperature, once a second (decrypted by aes_link rx)
@@ -258,6 +259,20 @@ class Receiver(threading.Thread):
             return self.frame.copy(), self.t_recv, self.seq
 
 
+def load_calibration():
+    """Alignment offset saved for this unit (see Calibration in the README); 0, 0 if none."""
+    try:
+        c = json.load(open(CALIB_FILE))
+        return int(c["dx"]), int(c["dy"])
+    except (OSError, ValueError, KeyError):
+        return 0, 0
+
+
+def save_calibration(dx, dy):
+    with open(CALIB_FILE, "w") as f:
+        json.dump({"dx": dx, "dy": dy, "saved": datetime.datetime.now().isoformat(timespec="seconds")}, f)
+
+
 def draw_boxes(img, dets):
     for x1, y1, x2, y2, conf, heat, ok, name in dets:
         colour = (0, 255, 0) if ok else (0, 200, 255)  # green confirmed, amber RGB-only
@@ -346,7 +361,7 @@ class Processor(threading.Thread):
         self.window = window
         self.model, self.classes = model, classes
         self.rgb, self.thm, self.log, self.rec, self.board = rgb, thm, log, rec, board
-        self.dx = self.dy = 0
+        self.dx, self.dy = load_calibration()
         self.canvas = np.zeros((130 + 400, 2 * PANEL_W, 3), np.uint8)
         self.panels = np.zeros((400, 2 * PANEL_W, 3), np.uint8)
         self.lock = threading.Lock()
@@ -900,7 +915,8 @@ class Handler(BaseHTTPRequestHandler):
         elif a == "align":
             proc.dx += int(req.get("dx", 0))
             proc.dy += int(req.get("dy", 0))
-            log.event(f"alignment offset dx={proc.dx} dy={proc.dy}")
+            save_calibration(proc.dx, proc.dy)
+            log.event(f"alignment offset dx={proc.dx} dy={proc.dy} (saved)")
         elif a == "set":
             key, val = req.get("key"), req.get("value")
             try:
@@ -949,7 +965,7 @@ def main():
         raise SystemExit(f"model not found: {model_path}")
 
     log = Log()
-    log.event(f"start; model {os.path.basename(model_path)} classes {classes} conf {CONF}; "
+    log.event(f"start; alignment {load_calibration()}; model {os.path.basename(model_path)} classes {classes} conf {CONF}; "
               f"thermal rotate {THM_ROTATE is not None}; thermal FOV covers {FX:.3f} x {FY:.3f} of the RGB frame")
     board = Board(log, model_path, args.mission_min)
 
@@ -1006,7 +1022,8 @@ def main():
                 if k in (ord("w"), ord("a"), ord("s"), ord("d")):
                     proc.dx += {ord("a"): -5, ord("d"): 5}.get(k, 0)
                     proc.dy += {ord("w"): -5, ord("s"): 5}.get(k, 0)
-                    log.event(f"alignment offset dx={proc.dx} dy={proc.dy}")
+                    save_calibration(proc.dx, proc.dy)
+                    log.event(f"alignment offset dx={proc.dx} dy={proc.dy} (saved)")
         else:
             print("Ctrl+C to stop", flush=True)
             while not board.quit.is_set():
