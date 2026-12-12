@@ -1,0 +1,48 @@
+time,event
+15:02:37.629,"start; model best.pt classes [0, 1] conf 0.35; thermal rotate True; thermal FOV covers 0.273 x 0.637 of the RGB frame"
+15:02:37.662,"model classes: 0=pedestrian, 1=people"
+15:02:39.244,model warm
+15:02:39.244,RGB: waiting for stream
+15:02:39.244,THERMAL: waiting for stream
+15:02:39.272,spec board at http://127.0.0.1:8080
+15:02:40.253,"TELEMETRY connected: SoC 51.1 C, throttled 0x0"
+15:02:42.999,RGB: connected
+15:02:43.949,THERMAL: connected
+15:02:59.028,RGB: LINK LOST - reconnecting
+15:03:04.970,RGB: RESTORED (outage 5.94 s)
+15:03:16.986,RGB: LINK LOST - reconnecting
+15:03:18.952,RGB: RESTORED (outage 1.97 s)
+15:04:30.940,RGB: LINK LOST - reconnecting
+15:04:32.942,RGB: RESTORED (outage 2.00 s)
+15:07:43.931,RGB: LINK LOST - reconnecting
+15:07:47.868,RGB: RESTORED (outage 3.94 s)
+15:08:53.975,RGB: LINK LOST - reconnecting
+15:08:56.837,RGB: RESTORED (outage 2.86 s)
+15:10:24.984,"MISSION START (empty scene, Spec 7)"
+15:10:28.381,"MISSION END: 3 s, 64 frames, 0 decoy frames rejected, 0 alerts"
+15:14:02.600,"MISSION START (empty scene, Spec 7)"
+15:14:48.663,ALERT: person confirmed (1)
+15:14:48.718,alert cleared
+15:15:59.966,RGB: LINK LOST - reconnecting
+15:16:02.704,RGB: RESTORED (outage 2.74 s)
+15:17:00.924,ALERT: person confirmed (1)
+15:17:00.948,alert cleared
+15:17:35.756,RGB: LINK LOST - reconnecting
+15:17:37.743,RGB: RESTORED (outage 1.99 s)
+15:19:00.769,RGB: LINK LOST - reconnecting
+15:19:07.619,RGB: RESTORED (outage 6.85 s)
+15:20:51.917,ALERT: person confirmed (1)
+15:20:51.982,alert cleared
+15:20:58.227,ALERT: person confirmed (1)
+15:20:58.309,alert cleared
+15:20:59.201,ALERT: person confirmed (1)
+15:20:59.258,alert cleared
+15:21:17.873,RGB: LINK LOST - reconnecting
+15:21:19.625,RGB: RESTORED (outage 1.75 s)
+15:21:25.470,THERMAL: LINK LOST - reconnecting
+15:21:26.847,THERMAL: RESTORED (outage 1.38 s)
+15:21:55.785,THERMAL: LINK LOST - reconnecting
+15:21:55.797,RGB: LINK LOST - reconnecting
+15:25:00.090,"MISSION END: 658 s, 7901 frames, 591 decoy frames rejected, 5 alerts"
+15:25:00.093,SPEC BOARD SNAPSHOT -> logs/spec_board_20261116_152500.json
+15:25:00.512,SUMMARY frames=20309 proc_ms median=20.0 p95=30.4 max=3044.8 | processed fps mean=19.6 min=0.3

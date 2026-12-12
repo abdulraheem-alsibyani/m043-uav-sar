@@ -1,0 +1,5 @@
+time,event
+18:37:46.134,start; thermal FOV covers 0.341 x 0.510 of the RGB frame
+18:37:47.809,model warm
+18:37:47.809,RGB: waiting for stream
+18:37:47.810,THERMAL: waiting for stream

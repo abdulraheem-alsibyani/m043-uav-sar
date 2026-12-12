@@ -1,0 +1,29 @@
+time,event
+16:05:52.679,start; model yolov8n.pt classes [0] conf 0.35; thermal rotate True; thermal FOV covers 0.273 x 0.637 of the RGB frame
+16:05:52.714,model classes: 0=person
+16:05:54.335,model warm
+16:05:54.335,RGB: waiting for stream
+16:05:54.335,THERMAL: waiting for stream
+16:05:54.369,spec board at http://127.0.0.1:8080
+16:05:56.460,RGB: connected
+16:05:57.206,THERMAL: connected
+16:06:55.539,RGB: LINK LOST - reconnecting
+16:06:58.447,RGB: RESTORED (outage 2.91 s)
+16:07:30.484,RGB: LINK LOST - reconnecting
+16:07:34.439,RGB: RESTORED (outage 3.96 s)
+16:08:25.442,RGB: LINK LOST - reconnecting
+16:08:27.393,RGB: RESTORED (outage 1.95 s)
+16:10:46.431,RGB: LINK LOST - reconnecting
+16:10:48.365,RGB: RESTORED (outage 1.93 s)
+16:11:02.406,RGB: LINK LOST - reconnecting
+16:11:06.347,RGB: RESTORED (outage 3.94 s)
+16:11:56.576,THERMAL: LINK LOST - reconnecting
+16:11:56.622,RGB: LINK LOST - reconnecting
+16:19:01.675,RGB: RESTORED (outage 425.05 s)
+16:19:09.201,THERMAL: RESTORED (outage 432.62 s)
+16:19:18.307,RGB: LINK LOST - reconnecting
+16:19:20.183,RGB: RESTORED (outage 1.88 s)
+16:19:38.015,SPEC BOARD SNAPSHOT -> logs/spec_board_20261116_161938.json
+16:19:38.145,RGB: LINK LOST - reconnecting
+16:19:38.202,THERMAL: LINK LOST - reconnecting
+16:19:38.529,SUMMARY frames=7601 proc_ms median=19.8 p95=28.8 max=584.9 | processed fps mean=22.5 min=0.0

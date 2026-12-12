@@ -1,0 +1,33 @@
+time,event
+20:20:33.557,start; thermal FOV covers 0.341 x 0.510 of the RGB frame
+20:20:35.157,model warm
+20:20:35.157,RGB: waiting for stream
+20:20:35.158,THERMAL: waiting for stream
+20:20:37.259,RGB: connected
+20:20:37.377,THERMAL: connected
+20:20:37.544,ALERT: person confirmed (1)
+20:20:43.534,alignment offset dx=0 dy=5
+20:20:44.018,alignment offset dx=0 dy=10
+20:20:44.056,alignment offset dx=0 dy=15
+20:20:44.082,alignment offset dx=0 dy=20
+20:20:44.119,alignment offset dx=0 dy=25
+20:20:44.156,alignment offset dx=0 dy=30
+20:20:44.181,alignment offset dx=0 dy=35
+20:20:44.218,alignment offset dx=0 dy=40
+20:20:44.255,alignment offset dx=0 dy=45
+20:20:44.281,alignment offset dx=0 dy=50
+20:20:44.318,alignment offset dx=0 dy=55
+20:20:44.356,alignment offset dx=0 dy=60
+20:20:44.382,alignment offset dx=0 dy=65
+20:20:44.419,alignment offset dx=0 dy=70
+20:20:44.456,alignment offset dx=0 dy=75
+20:20:44.481,alignment offset dx=0 dy=80
+20:20:44.517,alignment offset dx=0 dy=85
+20:20:44.554,alignment offset dx=0 dy=90
+20:20:44.928,alignment offset dx=0 dy=95
+20:20:46.108,alignment offset dx=0 dy=100
+20:20:46.304,alignment offset dx=0 dy=105
+20:20:46.482,alignment offset dx=0 dy=110
+20:20:46.662,alignment offset dx=0 dy=115
+20:20:46.855,alignment offset dx=0 dy=120
+20:21:55.236,SUMMARY frames=2335 proc_ms median=21.7 p95=29.2 max=112.9 | processed fps mean=29.6 min=0.4

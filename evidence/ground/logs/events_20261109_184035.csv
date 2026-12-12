@@ -1,0 +1,15 @@
+time,event
+18:40:35.015,start; thermal FOV covers 0.341 x 0.510 of the RGB frame
+18:40:36.711,model warm
+18:40:36.711,RGB: waiting for stream
+18:40:36.711,THERMAL: waiting for stream
+18:40:38.218,THERMAL: connected
+18:40:39.679,RGB: connected
+18:40:45.368,ALERT: person confirmed (1)
+18:40:46.943,alert cleared
+18:47:31.600,RGB: LINK LOST - reconnecting
+18:47:33.537,RGB: RESTORED (outage 1.94 s)
+18:48:08.674,RGB: LINK LOST - reconnecting
+18:48:09.505,THERMAL: LINK LOST - reconnecting
+18:48:12.640,RGB: RESTORED (outage 3.97 s)
+18:48:14.273,THERMAL: RESTORED (outage 4.77 s)

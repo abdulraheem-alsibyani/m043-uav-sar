@@ -1,0 +1,40 @@
+time,event
+15:32:06.679,start; model yolov8n.pt classes [0] conf 0.35; thermal rotate True; thermal FOV covers 0.273 x 0.637 of the RGB frame
+15:32:06.715,model classes: 0=person
+15:32:08.340,model warm
+15:32:08.340,RGB: waiting for stream
+15:32:08.340,THERMAL: waiting for stream
+15:32:08.353,spec board at http://127.0.0.1:8080
+15:32:09.286,"TELEMETRY connected: SoC 51.6 C, throttled 0x0"
+15:32:09.851,THERMAL: connected
+15:32:14.324,RGB: connected
+15:33:08.392,RGB: LINK LOST - reconnecting
+15:33:14.386,RGB: RESTORED (outage 5.99 s)
+15:34:08.264,ALERT: person confirmed (1)
+15:34:08.941,alert cleared
+15:34:35.428,ALERT: person confirmed (1)
+15:34:35.696,alert cleared
+15:35:36.446,RGB: LINK LOST - reconnecting
+15:35:41.319,RGB: RESTORED (outage 4.87 s)
+15:36:10.012,ALERT: person confirmed (1)
+15:36:10.072,alert cleared
+15:36:39.936,ALERT: person confirmed (1)
+15:36:39.963,alert cleared
+15:36:40.308,ALERT: person confirmed (1)
+15:36:40.364,alert cleared
+15:36:54.388,ALERT: person confirmed (1)
+15:36:54.623,alert cleared
+15:36:54.789,ALERT: person confirmed (1)
+15:36:54.887,alert cleared
+15:36:55.054,ALERT: person confirmed (1)
+15:36:55.630,alert cleared
+15:36:56.157,ALERT: person confirmed (1)
+15:36:56.194,alert cleared
+15:37:15.218,ALERT: person confirmed (1)
+15:37:15.355,alert cleared
+15:37:34.763,THERMAL: LINK LOST - reconnecting
+15:37:34.808,RGB: LINK LOST - reconnecting
+15:45:16.906,THERMAL: RESTORED (outage 462.14 s)
+15:45:23.103,RGB: RESTORED (outage 468.29 s)
+15:45:27.291,SPEC BOARD SNAPSHOT -> logs/spec_board_20261116_154527.json
+15:45:27.502,SUMMARY frames=5099 proc_ms median=20.9 p95=33.5 max=254.4 | processed fps mean=17.7 min=0.0

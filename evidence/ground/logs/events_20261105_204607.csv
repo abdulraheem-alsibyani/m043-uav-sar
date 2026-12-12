@@ -1,0 +1,149 @@
+time,event
+20:46:07.018,start; thermal FOV covers 0.341 x 0.510 of the RGB frame
+20:46:08.630,model warm
+20:46:08.630,RGB: waiting for stream
+20:46:08.630,THERMAL: waiting for stream
+20:46:10.108,THERMAL: connected
+20:46:11.299,RGB: connected
+20:46:11.612,ALERT: person confirmed (1)
+20:46:37.179,alert cleared
+20:46:37.444,ALERT: person confirmed (2)
+20:47:33.859,alert cleared
+20:47:34.040,ALERT: person confirmed (1)
+20:47:34.302,alert cleared
+20:47:34.691,ALERT: person confirmed (1)
+20:47:34.844,alert cleared
+20:47:35.152,ALERT: person confirmed (1)
+20:47:35.284,alert cleared
+20:47:36.624,ALERT: person confirmed (1)
+20:47:37.456,alert cleared
+20:47:38.650,ALERT: person confirmed (1)
+20:47:38.856,alert cleared
+20:47:39.066,ALERT: person confirmed (1)
+20:47:40.718,alert cleared
+20:47:40.873,ALERT: person confirmed (1)
+20:47:41.272,alert cleared
+20:47:41.607,ALERT: person confirmed (1)
+20:47:43.742,alert cleared
+20:47:43.994,ALERT: person confirmed (1)
+20:47:45.161,alert cleared
+20:47:45.431,ALERT: person confirmed (1)
+20:47:46.304,alert cleared
+20:47:46.470,ALERT: person confirmed (1)
+20:47:47.060,alert cleared
+20:47:47.403,ALERT: person confirmed (1)
+20:47:47.626,alert cleared
+20:47:47.809,ALERT: person confirmed (1)
+20:47:48.256,alert cleared
+20:47:48.628,ALERT: person confirmed (1)
+20:47:48.704,alert cleared
+20:47:49.660,ALERT: person confirmed (1)
+20:47:49.687,alert cleared
+20:47:51.697,ALERT: person confirmed (1)
+20:47:56.895,alert cleared
+20:47:57.172,ALERT: person confirmed (1)
+20:47:57.446,alert cleared
+20:47:57.822,ALERT: person confirmed (1)
+20:47:57.916,alert cleared
+20:47:58.116,ALERT: person confirmed (1)
+20:47:58.150,alert cleared
+20:47:59.692,ALERT: person confirmed (1)
+20:47:59.817,alert cleared
+20:48:00.821,ALERT: person confirmed (1)
+20:48:00.925,alert cleared
+20:48:01.312,ALERT: person confirmed (3)
+20:48:01.640,alert cleared
+20:48:01.825,ALERT: person confirmed (1)
+20:48:02.019,alert cleared
+20:48:02.189,ALERT: person confirmed (1)
+20:48:02.238,alert cleared
+20:48:02.437,ALERT: person confirmed (1)
+20:48:02.604,alert cleared
+20:48:02.811,ALERT: person confirmed (1)
+20:48:02.938,alert cleared
+20:48:09.437,alignment offset dx=0 dy=5
+20:48:09.680,alignment offset dx=0 dy=10
+20:48:09.890,ALERT: person confirmed (1)
+20:48:10.179,alignment offset dx=0 dy=15
+20:48:10.484,alignment offset dx=0 dy=20
+20:48:10.754,alignment offset dx=0 dy=25
+20:48:10.961,alignment offset dx=0 dy=30
+20:48:11.145,alignment offset dx=0 dy=35
+20:48:11.724,alignment offset dx=0 dy=40
+20:48:12.114,alignment offset dx=0 dy=45
+20:48:13.129,alert cleared
+20:48:29.532,ALERT: person confirmed (1)
+20:48:29.602,alert cleared
+20:49:48.606,ALERT: person confirmed (1)
+20:49:48.690,alert cleared
+20:49:55.929,ALERT: person confirmed (1)
+20:49:55.984,alert cleared
+20:49:56.158,ALERT: person confirmed (1)
+20:49:59.293,alert cleared
+20:49:59.564,ALERT: person confirmed (1)
+20:49:59.597,alert cleared
+20:50:44.007,ALERT: person confirmed (1)
+20:50:44.145,alert cleared
+20:51:24.091,ALERT: person confirmed (1)
+20:51:24.118,alert cleared
+20:51:25.764,ALERT: person confirmed (1)
+20:51:26.584,alert cleared
+20:51:27.087,ALERT: person confirmed (1)
+20:51:27.427,alert cleared
+20:51:28.323,ALERT: person confirmed (1)
+20:51:28.493,alert cleared
+20:51:32.829,ALERT: person confirmed (2)
+20:51:32.928,alert cleared
+20:51:34.488,ALERT: person confirmed (1)
+20:51:35.363,alert cleared
+20:51:38.995,ALERT: person confirmed (1)
+20:51:39.054,alert cleared
+20:51:39.663,ALERT: person confirmed (1)
+20:51:39.683,alert cleared
+20:52:07.495,ALERT: person confirmed (1)
+20:52:07.574,alert cleared
+20:52:09.378,ALERT: person confirmed (1)
+20:52:09.406,alert cleared
+20:52:10.016,ALERT: person confirmed (1)
+20:52:10.082,alert cleared
+20:52:23.719,ALERT: person confirmed (1)
+20:52:24.152,alert cleared
+20:52:26.934,ALERT: person confirmed (1)
+20:52:27.134,alert cleared
+20:52:28.365,ALERT: person confirmed (1)
+20:52:28.416,alert cleared
+20:52:29.861,ALERT: person confirmed (1)
+20:52:30.096,alert cleared
+20:52:33.548,ALERT: person confirmed (1)
+20:52:33.604,alert cleared
+20:52:40.006,ALERT: person confirmed (1)
+20:52:40.034,alert cleared
+20:52:40.403,ALERT: person confirmed (1)
+20:52:40.475,alert cleared
+20:52:41.474,ALERT: person confirmed (1)
+20:52:41.528,alert cleared
+20:52:42.918,ALERT: person confirmed (1)
+20:52:42.997,alert cleared
+20:52:43.703,ALERT: person confirmed (1)
+20:52:43.731,alert cleared
+20:52:46.464,ALERT: person confirmed (1)
+20:52:46.693,alert cleared
+20:52:49.733,ALERT: person confirmed (1)
+20:52:49.754,alert cleared
+20:52:53.851,ALERT: person confirmed (1)
+20:52:53.878,alert cleared
+20:52:58.629,ALERT: person confirmed (1)
+20:52:58.693,alert cleared
+20:52:59.666,ALERT: person confirmed (1)
+20:52:59.831,alert cleared
+20:53:16.897,MARK
+21:05:31.033,ALERT: person confirmed (1)
+21:05:43.504,MARK
+21:06:05.292,alert cleared
+21:06:05.453,ALERT: person confirmed (1)
+21:06:59.804,alert cleared
+21:07:00.383,ALERT: person confirmed (1)
+21:07:01.781,alert cleared
+21:07:01.955,ALERT: person confirmed (1)
+21:07:29.447,MARK
+21:07:31.689,SUMMARY frames=38114 proc_ms median=20.9 p95=28.7 max=457.3 | processed fps mean=29.8 min=0.3

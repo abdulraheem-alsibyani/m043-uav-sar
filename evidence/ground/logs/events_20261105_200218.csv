@@ -1,0 +1,495 @@
+time,event
+20:02:18.549,start; thermal FOV covers 0.341 x 0.510 of the RGB frame
+20:02:20.559,model warm
+20:02:20.559,RGB: waiting for stream
+20:02:20.559,THERMAL: waiting for stream
+20:02:52.443,RGB: connected
+20:05:22.601,RGB: LINK LOST - reconnecting
+20:05:24.954,RGB: RESTORED (outage 2.35 s)
+20:05:26.841,THERMAL: connected
+20:05:27.075,ALERT: person confirmed (1)
+20:05:28.249,alert cleared
+20:05:28.439,ALERT: person confirmed (1)
+20:05:37.230,alert cleared
+20:05:37.412,ALERT: person confirmed (1)
+20:05:38.282,alert cleared
+20:05:38.465,ALERT: person confirmed (1)
+20:05:44.351,alert cleared
+20:05:44.547,ALERT: person confirmed (1)
+20:05:45.318,alert cleared
+20:05:45.505,ALERT: person confirmed (1)
+20:05:47.833,alert cleared
+20:05:48.080,ALERT: person confirmed (1)
+20:05:49.215,alert cleared
+20:05:49.682,ALERT: person confirmed (1)
+20:05:50.233,alert cleared
+20:05:50.454,ALERT: person confirmed (1)
+20:05:55.630,alert cleared
+20:05:55.841,ALERT: person confirmed (1)
+20:05:57.914,alert cleared
+20:05:58.100,ALERT: person confirmed (1)
+20:05:58.663,alert cleared
+20:05:58.848,ALERT: person confirmed (1)
+20:05:59.217,alert cleared
+20:05:59.401,ALERT: person confirmed (1)
+20:06:09.239,alert cleared
+20:06:09.448,ALERT: person confirmed (1)
+20:06:09.821,alert cleared
+20:06:10.127,ALERT: person confirmed (1)
+20:06:10.167,alert cleared
+20:06:10.910,ALERT: person confirmed (1)
+20:06:11.099,alert cleared
+20:06:12.036,ALERT: person confirmed (1)
+20:06:12.435,alert cleared
+20:06:12.641,ALERT: person confirmed (1)
+20:06:12.681,alert cleared
+20:06:12.874,ALERT: person confirmed (1)
+20:06:13.202,alert cleared
+20:06:13.674,ALERT: person confirmed (1)
+20:06:13.801,alert cleared
+20:06:15.153,ALERT: person confirmed (1)
+20:06:15.313,alert cleared
+20:06:15.914,ALERT: person confirmed (1)
+20:06:15.948,alert cleared
+20:06:16.705,ALERT: person confirmed (1)
+20:06:16.785,alert cleared
+20:06:16.981,ALERT: person confirmed (1)
+20:06:17.014,alert cleared
+20:06:17.560,ALERT: person confirmed (1)
+20:06:18.049,alert cleared
+20:06:18.415,ALERT: person confirmed (2)
+20:06:19.219,alert cleared
+20:06:19.431,ALERT: person confirmed (1)
+20:06:19.548,alert cleared
+20:06:19.745,ALERT: person confirmed (1)
+20:06:19.833,alert cleared
+20:06:20.534,ALERT: person confirmed (1)
+20:06:20.890,alert cleared
+20:06:21.605,ALERT: person confirmed (1)
+20:06:22.050,alert cleared
+20:06:23.739,ALERT: person confirmed (1)
+20:06:24.053,alert cleared
+20:06:24.598,ALERT: person confirmed (1)
+20:06:24.677,alert cleared
+20:06:29.675,ALERT: person confirmed (1)
+20:06:29.716,alert cleared
+20:06:39.143,ALERT: person confirmed (1)
+20:06:39.186,alert cleared
+20:06:40.565,ALERT: person confirmed (1)
+20:06:40.957,alert cleared
+20:06:42.819,ALERT: person confirmed (1)
+20:06:42.896,alert cleared
+20:06:43.184,ALERT: person confirmed (1)
+20:06:43.255,alert cleared
+20:06:44.516,ALERT: person confirmed (2)
+20:06:44.630,alert cleared
+20:06:44.814,ALERT: person confirmed (1)
+20:06:44.850,alert cleared
+20:06:45.415,ALERT: person confirmed (1)
+20:06:45.448,alert cleared
+20:06:56.887,ALERT: person confirmed (1)
+20:06:57.194,alert cleared
+20:06:57.646,ALERT: person confirmed (1)
+20:06:57.712,alert cleared
+20:06:57.926,ALERT: person confirmed (1)
+20:06:57.965,alert cleared
+20:06:58.534,ALERT: person confirmed (1)
+20:06:58.682,alert cleared
+20:07:00.518,ALERT: person confirmed (1)
+20:07:01.198,alert cleared
+20:07:02.081,ALERT: person confirmed (1)
+20:07:02.192,alert cleared
+20:07:02.748,ALERT: person confirmed (1)
+20:07:02.813,alert cleared
+20:07:38.736,ALERT: person confirmed (1)
+20:07:38.775,alert cleared
+20:07:42.980,ALERT: person confirmed (1)
+20:07:43.165,alert cleared
+20:07:43.631,ALERT: person confirmed (1)
+20:07:46.010,alert cleared
+20:07:46.311,ALERT: person confirmed (2)
+20:07:46.494,alert cleared
+20:07:49.851,ALERT: person confirmed (1)
+20:07:50.297,alert cleared
+20:07:51.921,ALERT: person confirmed (1)
+20:07:51.963,alert cleared
+20:07:52.266,ALERT: person confirmed (1)
+20:07:52.297,alert cleared
+20:08:02.349,ALERT: person confirmed (1)
+20:08:02.954,alert cleared
+20:08:03.144,ALERT: person confirmed (1)
+20:08:03.212,alert cleared
+20:08:03.481,ALERT: person confirmed (1)
+20:08:04.777,alert cleared
+20:08:05.047,ALERT: person confirmed (2)
+20:08:05.266,alert cleared
+20:08:05.747,ALERT: person confirmed (1)
+20:08:06.192,alert cleared
+20:08:06.684,ALERT: person confirmed (1)
+20:08:06.749,alert cleared
+20:08:11.096,ALERT: person confirmed (1)
+20:08:11.430,alert cleared
+20:08:17.812,ALERT: person confirmed (1)
+20:08:17.931,alert cleared
+20:08:18.151,ALERT: person confirmed (1)
+20:08:19.824,alert cleared
+20:08:20.013,ALERT: person confirmed (2)
+20:08:20.379,alert cleared
+20:08:20.803,ALERT: person confirmed (1)
+20:08:22.167,alert cleared
+20:08:22.547,ALERT: person confirmed (1)
+20:08:22.914,alert cleared
+20:08:23.900,ALERT: person confirmed (1)
+20:08:24.009,alert cleared
+20:08:24.762,ALERT: person confirmed (1)
+20:08:25.354,alert cleared
+20:08:25.584,ALERT: person confirmed (1)
+20:08:26.297,alert cleared
+20:08:26.626,ALERT: person confirmed (1)
+20:08:31.675,alert cleared
+20:08:32.259,ALERT: person confirmed (1)
+20:08:32.344,alert cleared
+20:08:32.929,ALERT: person confirmed (3)
+20:08:33.118,alert cleared
+20:08:33.430,ALERT: person confirmed (1)
+20:08:33.614,alert cleared
+20:08:33.842,ALERT: person confirmed (1)
+20:08:34.027,alert cleared
+20:08:37.735,THERMAL: LINK LOST - reconnecting
+20:08:39.372,THERMAL: RESTORED (outage 1.64 s)
+20:08:41.710,ALERT: person confirmed (1)
+20:08:42.169,alert cleared
+20:08:42.398,ALERT: person confirmed (1)
+20:08:42.577,alert cleared
+20:08:42.950,ALERT: person confirmed (1)
+20:08:44.282,alert cleared
+20:08:44.503,ALERT: person confirmed (1)
+20:08:45.390,alert cleared
+20:08:45.687,ALERT: person confirmed (2)
+20:08:46.706,alert cleared
+20:09:36.265,ALERT: person confirmed (1)
+20:09:39.433,alert cleared
+20:09:40.299,ALERT: person confirmed (2)
+20:09:40.777,alert cleared
+20:10:44.151,ALERT: person confirmed (1)
+20:10:44.619,alert cleared
+20:10:45.388,ALERT: person confirmed (1)
+20:10:51.919,alert cleared
+20:10:52.114,ALERT: person confirmed (1)
+20:10:58.199,alert cleared
+20:10:58.403,ALERT: person confirmed (1)
+20:11:01.211,alert cleared
+20:11:01.611,ALERT: person confirmed (1)
+20:11:10.076,alert cleared
+20:11:10.283,ALERT: person confirmed (1)
+20:11:10.319,alert cleared
+20:11:10.613,ALERT: person confirmed (1)
+20:11:12.697,alert cleared
+20:11:15.033,ALERT: person confirmed (1)
+20:11:15.153,alert cleared
+20:11:16.261,ALERT: person confirmed (1)
+20:11:26.556,alert cleared
+20:11:26.755,ALERT: person confirmed (1)
+20:11:26.795,alert cleared
+20:11:30.090,ALERT: person confirmed (1)
+20:11:30.131,alert cleared
+20:11:30.410,ALERT: person confirmed (1)
+20:11:30.530,alert cleared
+20:11:30.718,ALERT: person confirmed (1)
+20:11:32.011,alert cleared
+20:11:32.862,ALERT: person confirmed (1)
+20:11:33.475,alert cleared
+20:11:34.091,ALERT: person confirmed (1)
+20:11:34.784,alert cleared
+20:11:36.928,ALERT: person confirmed (2)
+20:11:37.144,alert cleared
+20:11:37.331,ALERT: person confirmed (2)
+20:11:37.478,alert cleared
+20:11:46.018,ALERT: person confirmed (1)
+20:11:46.512,alert cleared
+20:11:47.257,ALERT: person confirmed (2)
+20:11:48.045,alert cleared
+20:11:49.361,ALERT: person confirmed (2)
+20:11:49.627,alert cleared
+20:11:49.859,ALERT: person confirmed (1)
+20:11:54.616,alert cleared
+20:12:28.092,ALERT: person confirmed (1)
+20:12:28.135,alert cleared
+20:12:28.848,ALERT: person confirmed (1)
+20:12:32.500,alert cleared
+20:12:32.700,ALERT: person confirmed (1)
+20:12:33.037,alert cleared
+20:12:33.244,ALERT: person confirmed (2)
+20:12:34.181,alert cleared
+20:12:34.383,ALERT: person confirmed (1)
+20:12:34.459,alert cleared
+20:12:34.875,ALERT: person confirmed (1)
+20:12:35.162,alert cleared
+20:12:35.399,ALERT: person confirmed (1)
+20:12:35.554,alert cleared
+20:12:36.710,ALERT: person confirmed (1)
+20:12:37.727,alert cleared
+20:12:42.465,ALERT: person confirmed (1)
+20:12:42.503,alert cleared
+20:12:43.900,ALERT: person confirmed (1)
+20:12:44.029,alert cleared
+20:12:44.493,ALERT: person confirmed (1)
+20:12:44.846,alert cleared
+20:12:46.614,ALERT: person confirmed (2)
+20:12:47.392,alert cleared
+20:12:51.131,ALERT: person confirmed (1)
+20:12:51.167,alert cleared
+20:12:51.780,ALERT: person confirmed (1)
+20:12:51.821,alert cleared
+20:12:52.046,ALERT: person confirmed (1)
+20:12:52.237,alert cleared
+20:12:53.689,ALERT: person confirmed (1)
+20:12:53.888,alert cleared
+20:12:54.149,ALERT: person confirmed (1)
+20:12:54.953,alert cleared
+20:12:55.217,ALERT: person confirmed (1)
+20:13:01.883,alert cleared
+20:13:02.083,ALERT: person confirmed (1)
+20:13:02.200,alert cleared
+20:13:16.734,ALERT: person confirmed (1)
+20:13:18.963,alert cleared
+20:13:20.633,ALERT: person confirmed (1)
+20:13:26.753,alert cleared
+20:13:29.832,ALERT: person confirmed (1)
+20:13:30.780,alert cleared
+20:13:31.156,ALERT: person confirmed (1)
+20:13:32.265,alert cleared
+20:13:35.047,ALERT: person confirmed (1)
+20:13:35.800,alert cleared
+20:13:37.112,ALERT: person confirmed (1)
+20:13:37.179,alert cleared
+20:13:37.412,ALERT: person confirmed (2)
+20:13:37.444,alert cleared
+20:13:37.639,ALERT: person confirmed (1)
+20:13:37.845,alert cleared
+20:13:38.384,ALERT: person confirmed (1)
+20:13:38.423,alert cleared
+20:13:38.667,ALERT: person confirmed (1)
+20:13:38.709,alert cleared
+20:13:38.937,ALERT: person confirmed (1)
+20:13:39.462,alert cleared
+20:13:39.657,ALERT: person confirmed (1)
+20:13:40.027,alert cleared
+20:13:40.815,ALERT: person confirmed (1)
+20:13:41.087,alert cleared
+20:13:41.278,ALERT: person confirmed (1)
+20:13:41.352,alert cleared
+20:13:41.619,ALERT: person confirmed (1)
+20:13:41.929,alert cleared
+20:13:42.118,ALERT: person confirmed (2)
+20:13:42.463,alert cleared
+20:13:42.657,ALERT: person confirmed (1)
+20:13:42.702,alert cleared
+20:13:43.414,ALERT: person confirmed (1)
+20:13:44.117,alert cleared
+20:13:44.313,ALERT: person confirmed (1)
+20:13:46.428,alert cleared
+20:13:46.660,ALERT: person confirmed (1)
+20:13:52.046,alert cleared
+20:13:52.666,ALERT: person confirmed (1)
+20:13:52.744,alert cleared
+20:13:56.198,ALERT: person confirmed (1)
+20:13:56.316,alert cleared
+20:13:57.911,ALERT: person confirmed (2)
+20:13:57.982,alert cleared
+20:13:58.179,ALERT: person confirmed (1)
+20:13:58.215,alert cleared
+20:13:58.726,ALERT: person confirmed (1)
+20:13:58.843,alert cleared
+20:13:59.166,ALERT: person confirmed (2)
+20:13:59.400,alert cleared
+20:14:00.110,ALERT: person confirmed (1)
+20:14:00.339,alert cleared
+20:14:03.195,ALERT: person confirmed (1)
+20:14:03.229,alert cleared
+20:14:04.099,ALERT: person confirmed (2)
+20:14:04.325,alert cleared
+20:14:05.354,ALERT: person confirmed (1)
+20:14:10.483,alert cleared
+20:14:18.837,ALERT: person confirmed (1)
+20:14:19.199,alert cleared
+20:14:19.747,ALERT: person confirmed (2)
+20:14:20.423,alert cleared
+20:14:20.733,ALERT: person confirmed (1)
+20:14:20.860,alert cleared
+20:14:21.183,ALERT: person confirmed (1)
+20:14:21.261,alert cleared
+20:14:22.755,ALERT: person confirmed (1)
+20:14:22.797,alert cleared
+20:14:23.146,ALERT: person confirmed (1)
+20:14:25.473,alert cleared
+20:14:25.699,ALERT: person confirmed (1)
+20:14:25.780,alert cleared
+20:14:26.066,ALERT: person confirmed (2)
+20:14:28.454,alert cleared
+20:14:28.662,ALERT: person confirmed (1)
+20:14:31.879,alert cleared
+20:14:32.080,ALERT: person confirmed (2)
+20:14:32.431,alert cleared
+20:14:32.633,ALERT: person confirmed (1)
+20:14:33.461,alert cleared
+20:14:33.661,ALERT: person confirmed (1)
+20:14:33.930,alert cleared
+20:14:35.188,ALERT: person confirmed (2)
+20:14:35.351,alert cleared
+20:14:35.924,ALERT: person confirmed (1)
+20:14:36.430,alert cleared
+20:14:51.233,ALERT: person confirmed (1)
+20:14:51.270,alert cleared
+20:14:52.580,ALERT: person confirmed (1)
+20:14:52.777,alert cleared
+20:14:55.765,ALERT: person confirmed (1)
+20:14:55.802,alert cleared
+20:15:02.693,ALERT: person confirmed (1)
+20:15:02.763,alert cleared
+20:15:04.445,ALERT: person confirmed (1)
+20:15:07.781,alert cleared
+20:15:08.009,ALERT: person confirmed (1)
+20:15:08.626,alert cleared
+20:15:09.509,ALERT: person confirmed (1)
+20:15:18.040,alert cleared
+20:15:18.392,ALERT: person confirmed (1)
+20:15:19.407,alert cleared
+20:15:19.596,ALERT: person confirmed (1)
+20:15:19.972,alert cleared
+20:15:20.162,ALERT: person confirmed (1)
+20:15:20.242,alert cleared
+20:15:20.463,ALERT: person confirmed (1)
+20:15:20.498,alert cleared
+20:15:20.795,ALERT: person confirmed (1)
+20:15:20.981,alert cleared
+20:15:21.240,ALERT: person confirmed (1)
+20:15:21.276,alert cleared
+20:15:21.469,ALERT: person confirmed (1)
+20:15:25.545,alert cleared
+20:15:25.736,ALERT: person confirmed (1)
+20:15:37.380,alignment offset dx=-5 dy=0
+20:15:37.784,alignment offset dx=0 dy=0
+20:15:38.910,alignment offset dx=-5 dy=0
+20:15:39.010,alignment offset dx=0 dy=0
+20:15:39.448,alignment offset dx=5 dy=0
+20:15:39.931,alignment offset dx=10 dy=0
+20:15:39.985,alignment offset dx=15 dy=0
+20:15:40.009,alignment offset dx=20 dy=0
+20:15:40.034,alignment offset dx=25 dy=0
+20:15:40.091,alignment offset dx=30 dy=0
+20:15:40.133,alignment offset dx=35 dy=0
+20:15:40.188,alignment offset dx=40 dy=0
+20:15:40.217,alignment offset dx=45 dy=0
+20:15:40.246,alignment offset dx=50 dy=0
+20:15:40.275,alignment offset dx=55 dy=0
+20:15:40.303,alignment offset dx=60 dy=0
+20:15:40.338,alignment offset dx=65 dy=0
+20:15:40.375,alignment offset dx=70 dy=0
+20:15:40.405,alignment offset dx=75 dy=0
+20:15:40.468,alignment offset dx=80 dy=0
+20:15:40.512,alignment offset dx=85 dy=0
+20:15:40.536,alignment offset dx=90 dy=0
+20:15:40.566,alignment offset dx=95 dy=0
+20:15:40.605,alignment offset dx=100 dy=0
+20:15:40.636,alignment offset dx=105 dy=0
+20:15:40.682,alignment offset dx=110 dy=0
+20:15:40.704,alignment offset dx=115 dy=0
+20:15:40.779,alignment offset dx=120 dy=0
+20:15:40.815,alignment offset dx=125 dy=0
+20:15:40.843,alignment offset dx=130 dy=0
+20:15:40.866,alignment offset dx=135 dy=0
+20:15:40.941,alignment offset dx=140 dy=0
+20:15:40.971,alignment offset dx=145 dy=0
+20:15:41.008,alignment offset dx=150 dy=0
+20:15:41.035,alignment offset dx=155 dy=0
+20:15:41.081,alignment offset dx=160 dy=0
+20:15:41.107,alignment offset dx=165 dy=0
+20:15:41.148,alignment offset dx=170 dy=0
+20:15:41.176,alignment offset dx=175 dy=0
+20:15:41.197,alignment offset dx=180 dy=0
+20:15:41.260,alignment offset dx=185 dy=0
+20:15:41.296,alignment offset dx=190 dy=0
+20:15:41.332,alignment offset dx=190 dy=-5
+20:15:41.783,alignment offset dx=190 dy=-10
+20:15:41.814,alignment offset dx=190 dy=-15
+20:15:41.841,alignment offset dx=190 dy=-20
+20:15:41.910,alignment offset dx=190 dy=-25
+20:15:41.965,alignment offset dx=190 dy=-30
+20:15:42.005,alignment offset dx=190 dy=-35
+20:15:42.034,alignment offset dx=195 dy=-35
+20:15:42.350,alignment offset dx=195 dy=-30
+20:15:42.864,alignment offset dx=195 dy=-25
+20:15:42.894,alignment offset dx=195 dy=-20
+20:15:42.918,alignment offset dx=195 dy=-15
+20:15:42.976,alignment offset dx=195 dy=-10
+20:15:43.001,alignment offset dx=195 dy=-5
+20:15:43.043,alignment offset dx=195 dy=0
+20:15:43.068,alignment offset dx=195 dy=5
+20:15:43.105,alignment offset dx=195 dy=10
+20:15:43.147,alignment offset dx=195 dy=15
+20:15:43.208,alignment offset dx=195 dy=20
+20:15:43.229,alignment offset dx=195 dy=25
+20:15:43.258,alignment offset dx=195 dy=30
+20:15:43.305,alignment offset dx=195 dy=35
+20:15:43.336,alignment offset dx=195 dy=40
+20:15:43.371,alignment offset dx=195 dy=45
+20:15:43.411,alignment offset dx=195 dy=50
+20:15:43.434,alignment offset dx=195 dy=55
+20:15:43.477,alignment offset dx=195 dy=60
+20:15:43.847,alignment offset dx=195 dy=65
+20:15:44.391,alignment offset dx=195 dy=70
+20:15:44.459,alignment offset dx=195 dy=75
+20:16:03.108,alignment offset dx=195 dy=80
+20:16:03.590,alignment offset dx=195 dy=85
+20:16:03.613,alignment offset dx=195 dy=90
+20:16:03.659,alignment offset dx=195 dy=95
+20:16:03.686,alignment offset dx=195 dy=100
+20:16:03.718,alignment offset dx=195 dy=105
+20:16:03.756,alignment offset dx=195 dy=110
+20:16:03.788,alignment offset dx=195 dy=115
+20:16:03.818,alignment offset dx=195 dy=120
+20:16:03.868,alignment offset dx=195 dy=125
+20:16:03.891,alignment offset dx=195 dy=130
+20:16:03.925,alignment offset dx=195 dy=135
+20:16:03.956,alignment offset dx=195 dy=140
+20:16:04.072,alignment offset dx=195 dy=145
+20:16:04.551,alignment offset dx=195 dy=150
+20:16:04.573,alignment offset dx=195 dy=155
+20:16:04.630,alignment offset dx=195 dy=160
+20:16:04.662,alignment offset dx=195 dy=165
+20:16:04.696,alignment offset dx=195 dy=170
+20:16:04.736,alignment offset dx=195 dy=175
+20:16:04.758,alignment offset dx=195 dy=180
+20:16:04.970,alignment offset dx=190 dy=180
+20:16:05.505,alignment offset dx=185 dy=180
+20:16:05.561,alignment offset dx=180 dy=180
+20:16:05.585,alignment offset dx=175 dy=180
+20:16:05.625,alignment offset dx=170 dy=180
+20:16:05.654,alignment offset dx=165 dy=180
+20:16:05.677,alignment offset dx=160 dy=180
+20:16:05.717,alignment offset dx=155 dy=180
+20:16:05.762,alignment offset dx=150 dy=180
+20:16:05.795,alignment offset dx=145 dy=180
+20:16:05.823,alignment offset dx=140 dy=180
+20:16:05.855,alignment offset dx=135 dy=180
+20:16:05.887,alignment offset dx=130 dy=180
+20:16:05.914,alignment offset dx=125 dy=180
+20:16:05.963,alignment offset dx=120 dy=180
+20:16:05.997,alignment offset dx=115 dy=180
+20:16:06.030,alignment offset dx=110 dy=180
+20:16:06.071,alignment offset dx=105 dy=180
+20:16:06.125,alignment offset dx=100 dy=180
+20:16:06.154,alignment offset dx=95 dy=180
+20:16:06.374,alignment offset dx=95 dy=185
+20:16:06.885,alignment offset dx=95 dy=190
+20:16:06.920,alignment offset dx=95 dy=195
+20:16:06.955,alignment offset dx=95 dy=200
+20:16:06.988,alignment offset dx=95 dy=205
+20:16:07.017,alignment offset dx=95 dy=210
+20:16:08.338,alignment offset dx=90 dy=210
+20:16:08.552,alignment offset dx=85 dy=210
+20:16:21.218,alert cleared
+20:16:21.439,ALERT: person confirmed (1)
+20:17:09.611,alert cleared
+20:17:09.797,ALERT: person confirmed (1)

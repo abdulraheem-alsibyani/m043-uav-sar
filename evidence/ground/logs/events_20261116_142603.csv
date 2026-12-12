@@ -1,0 +1,94 @@
+time,event
+14:26:03.803,start; thermal FOV covers 0.341 x 0.637 of the RGB frame
+14:26:05.465,model warm
+14:26:05.465,RGB: waiting for stream
+14:26:05.466,THERMAL: waiting for stream
+14:26:07.533,RGB: connected
+14:26:07.927,THERMAL: connected
+14:26:20.716,ALERT: person confirmed (1)
+14:26:21.189,alert cleared
+14:26:21.888,ALERT: person confirmed (1)
+14:26:21.958,alert cleared
+14:26:22.110,ALERT: person confirmed (1)
+14:26:22.171,alert cleared
+14:26:23.789,ALERT: person confirmed (1)
+14:26:24.549,alert cleared
+14:26:24.883,ALERT: person confirmed (1)
+14:26:24.920,alert cleared
+14:26:25.076,ALERT: person confirmed (1)
+14:26:25.557,alert cleared
+14:26:25.753,ALERT: person confirmed (1)
+14:26:26.252,alert cleared
+14:26:29.789,ALERT: person confirmed (1)
+14:26:30.317,alert cleared
+14:26:31.321,ALERT: person confirmed (1)
+14:26:31.401,alert cleared
+14:26:31.584,ALERT: person confirmed (1)
+14:26:31.839,alert cleared
+14:26:32.373,ALERT: person confirmed (1)
+14:26:33.180,alert cleared
+14:26:33.414,ALERT: person confirmed (1)
+14:26:33.544,alert cleared
+14:26:33.818,ALERT: person confirmed (1)
+14:26:35.113,alert cleared
+14:26:37.226,alignment offset dx=5 dy=0
+14:26:37.374,alignment offset dx=10 dy=0
+14:26:37.817,alignment offset dx=15 dy=0
+14:26:38.005,alignment offset dx=20 dy=0
+14:26:38.227,alignment offset dx=25 dy=0
+14:26:38.451,alignment offset dx=30 dy=0
+14:26:38.660,alignment offset dx=35 dy=0
+14:26:38.894,alignment offset dx=40 dy=0
+14:26:39.193,alignment offset dx=45 dy=0
+14:26:39.634,alignment offset dx=50 dy=0
+14:26:42.952,ALERT: person confirmed (1)
+14:26:47.332,alert cleared
+14:26:50.645,ALERT: person confirmed (1)
+14:26:50.834,alert cleared
+14:26:51.403,ALERT: person confirmed (1)
+14:26:51.641,alert cleared
+14:26:51.883,ALERT: person confirmed (1)
+14:26:52.748,alert cleared
+14:26:52.917,ALERT: person confirmed (1)
+14:26:53.008,alert cleared
+14:26:53.379,ALERT: person confirmed (1)
+14:26:54.241,alert cleared
+14:26:54.546,ALERT: person confirmed (1)
+14:26:55.667,alert cleared
+14:27:15.380,THERMAL: LINK LOST - reconnecting
+14:27:15.386,RGB: LINK LOST - reconnecting
+14:44:34.193,THERMAL: RESTORED (outage 230.10 s)
+14:44:36.273,RGB: RESTORED (outage 232.18 s)
+14:45:30.573,ALERT: person confirmed (1)
+14:45:30.804,alert cleared
+14:45:30.974,ALERT: person confirmed (1)
+14:45:31.455,alert cleared
+14:45:31.724,ALERT: person confirmed (1)
+14:45:31.823,alert cleared
+14:45:54.162,alignment offset dx=45 dy=0
+14:45:54.441,alignment offset dx=40 dy=0
+14:46:14.018,alignment offset dx=35 dy=0
+14:46:14.470,alignment offset dx=30 dy=0
+14:46:14.511,alignment offset dx=25 dy=0
+14:46:14.539,alignment offset dx=20 dy=0
+14:46:14.578,alignment offset dx=15 dy=0
+14:46:14.607,alignment offset dx=10 dy=0
+14:46:14.635,alignment offset dx=5 dy=0
+14:46:14.676,alignment offset dx=0 dy=0
+14:46:14.704,alignment offset dx=-5 dy=0
+14:46:14.744,alignment offset dx=-10 dy=0
+14:46:14.773,alignment offset dx=-15 dy=0
+14:46:14.811,alignment offset dx=-20 dy=0
+14:46:14.840,alignment offset dx=-25 dy=0
+14:46:14.880,alignment offset dx=-30 dy=0
+14:46:14.908,alignment offset dx=-35 dy=0
+14:46:14.936,alignment offset dx=-40 dy=0
+14:46:14.975,alignment offset dx=-45 dy=0
+14:46:18.844,ALERT: person confirmed (1)
+14:46:18.874,alert cleared
+14:46:30.746,ALERT: person confirmed (1)
+14:46:30.873,alert cleared
+14:46:40.236,RGB: LINK LOST - reconnecting
+14:46:43.153,RGB: RESTORED (outage 2.92 s)
+14:47:15.775,THERMAL: LINK LOST - reconnecting
+14:47:15.787,RGB: LINK LOST - reconnecting

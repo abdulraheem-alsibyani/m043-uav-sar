@@ -1,0 +1,1 @@
+time,frame,rgb_seq,rgb_in_fps,thm_in_fps,proc_fps,align_ms,infer_ms,confirm_ms,proc_total_ms,draw_ms,frame_age_ms,pair_offset_ms,dets_raw,dets_confirmed,max_heat,alert

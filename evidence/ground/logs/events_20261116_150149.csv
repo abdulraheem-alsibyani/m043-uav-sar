@@ -1,0 +1,12 @@
+time,event
+15:01:49.734,"start; model best.pt classes [0, 1] conf 0.35; thermal rotate True; thermal FOV covers 0.273 x 0.637 of the RGB frame"
+15:01:49.767,"model classes: 0=pedestrian, 1=people"
+15:01:52.263,model warm
+15:01:52.263,RGB: waiting for stream
+15:01:52.263,THERMAL: waiting for stream
+15:01:52.304,spec board at http://127.0.0.1:8080
+15:02:10.187,"TELEMETRY connected: SoC 50.1 C, throttled 0x0"
+15:02:18.938,THERMAL: connected
+15:02:23.974,RGB: connected
+15:02:30.803,SPEC BOARD SNAPSHOT -> logs/spec_board_20261116_150230.json
+15:02:31.117,SUMMARY frames=65 proc_ms median=21.9 p95=34.6 max=596.8 | processed fps mean=9.2 min=0.0

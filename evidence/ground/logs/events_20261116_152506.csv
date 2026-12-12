@@ -1,0 +1,22 @@
+time,event
+15:25:06.794,"start; model best.pt classes [0, 1] conf 0.15; thermal rotate True; thermal FOV covers 0.273 x 0.637 of the RGB frame"
+15:25:06.826,"model classes: 0=pedestrian, 1=people"
+15:25:08.567,model warm
+15:25:08.567,RGB: waiting for stream
+15:25:08.567,THERMAL: waiting for stream
+15:25:08.588,spec board at http://127.0.0.1:8080
+15:25:14.627,"TELEMETRY connected: SoC 49.2 C, throttled 0x0"
+15:25:16.875,THERMAL: connected
+15:25:20.525,RGB: connected
+15:27:15.556,RGB: LINK LOST - reconnecting
+15:27:18.441,RGB: RESTORED (outage 2.89 s)
+15:27:37.345,ALERT: person confirmed (1)
+15:27:37.558,alert cleared
+15:28:37.444,RGB: LINK LOST - reconnecting
+15:28:39.427,RGB: RESTORED (outage 1.98 s)
+15:29:01.298,THERMAL: LINK LOST - reconnecting
+15:29:01.326,RGB: LINK LOST - reconnecting
+15:31:33.884,THERMAL: RESTORED (outage 152.58 s)
+15:31:41.410,RGB: RESTORED (outage 160.08 s)
+15:31:51.755,SPEC BOARD SNAPSHOT -> logs/spec_board_20261116_153151.json
+15:31:51.996,SUMMARY frames=3771 proc_ms median=20.3 p95=30.8 max=320.7 | processed fps mean=18.4 min=0.0

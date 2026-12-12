@@ -1,0 +1,41 @@
+time,event
+18:18:19.984,start; thermal FOV covers 0.341 x 0.510 of the RGB frame
+18:18:22.218,model warm
+18:18:22.221,RGB: waiting for stream
+18:18:22.221,THERMAL: waiting for stream
+18:18:24.772,THERMAL: connected
+18:18:27.236,RGB: connected
+18:18:29.486,ALERT: person confirmed (1)
+18:18:33.556,alert cleared
+18:18:34.274,ALERT: person confirmed (1)
+18:18:34.309,alert cleared
+18:18:37.497,ALERT: person confirmed (1)
+18:18:38.356,alert cleared
+18:18:40.686,ALERT: person confirmed (1)
+18:18:42.358,alert cleared
+18:18:44.378,ALERT: person confirmed (1)
+18:18:47.455,alert cleared
+18:18:48.122,ALERT: person confirmed (1)
+18:18:50.234,alert cleared
+18:18:50.566,ALERT: person confirmed (1)
+18:18:58.251,alert cleared
+18:21:46.129,ALERT: person confirmed (1)
+18:21:47.942,alert cleared
+18:21:48.130,ALERT: person confirmed (1)
+18:21:57.702,alert cleared
+18:21:58.083,ALERT: person confirmed (1)
+18:21:58.235,alert cleared
+18:22:00.350,ALERT: person confirmed (2)
+18:22:04.116,alert cleared
+18:24:26.144,THERMAL: LINK LOST - reconnecting
+18:24:26.158,RGB: LINK LOST - reconnecting
+18:25:20.163,RGB: RESTORED (outage 54.00 s)
+18:25:22.166,THERMAL: RESTORED (outage 56.02 s)
+18:27:20.345,ALERT: person confirmed (1)
+18:27:24.877,alert cleared
+18:27:25.265,ALERT: person confirmed (1)
+18:27:25.463,alert cleared
+18:27:26.403,ALERT: person confirmed (2)
+18:27:26.501,alert cleared
+18:33:12.869,THERMAL: LINK LOST - reconnecting
+18:33:12.893,RGB: LINK LOST - reconnecting

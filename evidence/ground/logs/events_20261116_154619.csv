@@ -1,0 +1,28 @@
+time,event
+15:46:19.083,start; model yolov8n.pt classes [0] conf 0.35; thermal rotate True; thermal FOV covers 0.273 x 0.637 of the RGB frame
+15:46:19.114,model classes: 0=person
+15:46:20.800,model warm
+15:46:20.800,RGB: waiting for stream
+15:46:20.801,THERMAL: waiting for stream
+15:46:20.816,spec board at http://127.0.0.1:8080
+15:46:22.303,"TELEMETRY connected: SoC 54.0 C, throttled 0x0"
+15:46:23.368,RGB: connected
+15:46:24.078,THERMAL: connected
+15:48:56.411,RGB: LINK LOST - reconnecting
+15:48:59.299,RGB: RESTORED (outage 2.89 s)
+15:51:24.704,ALERT: person confirmed (1)
+15:51:25.021,alert cleared
+15:51:39.373,RGB: LINK LOST - reconnecting
+15:51:42.283,RGB: RESTORED (outage 2.91 s)
+15:58:45.590,alignment offset dx=5 dy=0
+15:58:46.106,alignment offset dx=10 dy=0
+15:58:46.435,alignment offset dx=15 dy=0
+15:58:47.250,alignment offset dx=10 dy=0
+15:58:47.435,alignment offset dx=5 dy=0
+15:58:47.767,alignment offset dx=0 dy=0
+16:02:04.449,THERMAL: LINK LOST - reconnecting
+16:02:04.493,RGB: LINK LOST - reconnecting
+16:03:49.089,THERMAL: RESTORED (outage 104.64 s)
+16:03:50.058,RGB: RESTORED (outage 105.57 s)
+16:03:59.356,SPEC BOARD SNAPSHOT -> logs/spec_board_20261116_160359.json
+16:03:59.504,SUMMARY frames=20461 proc_ms median=20.8 p95=32.0 max=256.1 | processed fps mean=22.9 min=0.0

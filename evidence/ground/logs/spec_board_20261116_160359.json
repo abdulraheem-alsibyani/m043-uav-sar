@@ -1,0 +1,353 @@
+{
+  "time": "16:03:59.352",
+  "alert": false,
+  "recording": false,
+  "rec_n": 0,
+  "align": [
+    0,
+    0
+  ],
+  "links": {
+    "rgb": true,
+    "thm": true,
+    "aes": true,
+    "telem": true,
+    "internet": false,
+    "rgb_fps": 2.0,
+    "thm_fps": 27.3
+  },
+  "model": "yolov8n.pt",
+  "specs": [
+    {
+      "id": "C3",
+      "title": "Fully offline operation",
+      "owner": "ICS",
+      "status": "met-rec",
+      "headline": "Waiting for streams",
+      "req": "The detection and processing software shall function fully offline without internet connectivity.",
+      "details": [
+        [
+          "Internet route",
+          "none"
+        ],
+        [
+          "Processing",
+          "5.3 fps"
+        ],
+        [
+          "Model weights",
+          "yolov8n.pt on disk (6.5 MB)"
+        ],
+        [
+          "Network use",
+          "inbound UDP 5000-5002 only"
+        ]
+      ],
+      "evidence": "5 Nov: WAN cut, ping and DNS failed on both machines, GS held only inbound UDP sockets, 29.9 fps median while offline."
+    },
+    {
+      "id": "S4",
+      "title": "Dual-stream inference at 30 fps",
+      "owner": "ICS",
+      "status": "fail",
+      "headline": "5.3 fps processed, p95 44.0 ms per frame",
+      "req": "The ground station shall process dual camera streams and run inference at 30 frames per second.",
+      "details": [
+        [
+          "Input",
+          "RGB 2.0 fps, thermal 27.3 fps"
+        ],
+        [
+          "Processed (10 s)",
+          "5.3 fps"
+        ],
+        [
+          "Per frame",
+          "median 24.9 ms, p95 44.0 ms"
+        ],
+        [
+          "Budget",
+          "33.3 ms per frame"
+        ]
+      ],
+      "evidence": "5 Nov: 21,476 frames in 720 s = 29.8 fps sustained; processing median 21.7 ms, p95 29.2 ms."
+    },
+    {
+      "id": "S5",
+      "title": "AES-256 encrypted link",
+      "owner": "ICS",
+      "status": "met",
+      "headline": "AES-256-GCM, 256-bit key, 469,789 packets authenticated",
+      "req": "The communication link between the drone and the ground station shall be encrypted using AES-256.",
+      "details": [
+        [
+          "Cipher",
+          "AES-256-GCM (12-byte nonce, 16-byte tag per packet)"
+        ],
+        [
+          "Packets decrypted",
+          "469,789"
+        ],
+        [
+          "Rejected (auth fail)",
+          "0"
+        ],
+        [
+          "Forged-packet test",
+          "not run yet"
+        ]
+      ],
+      "evidence": "5 Nov: air packets entropy 8.000 bits/byte, MPEG-TS sync 0.8 % (chance) vs 100 % after decryption; wrong key rejected 100 % of packets.",
+      "actions": [
+        {
+          "id": "tamper",
+          "label": "Send forged packets",
+          "busy": false
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "title": "Automatic reconnection within 10 s",
+      "owner": "ICS",
+      "status": "met-rec",
+      "headline": "Run the dropout test to measure live",
+      "req": "The ground station software shall automatically re-establish connection within 10 s in case of connection loss.",
+      "details": [
+        [
+          "Last test",
+          "not run yet"
+        ],
+        [
+          "Link outages this session",
+          "RGB 2.9 s, RGB 2.9 s, THERMAL 104.6 s, RGB 105.6 s"
+        ]
+      ],
+      "evidence": "5 Nov: 5 radio dropouts, both streams restored 2.02-2.66 s after link up (mean 2.37 s).",
+      "actions": [
+        {
+          "id": "dropout",
+          "label": "Run dropout test (8 s radio off)",
+          "busy": false
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "title": "At most 1 false positive per mission",
+      "owner": "ICS",
+      "status": "met-rec",
+      "headline": "Start an empty-scene mission to measure live",
+      "progress": null,
+      "req": "The detection model shall produce no more than 1 false positive per mission (mission = 12 min, the hover endurance of Spec 1).",
+      "details": [
+        [
+          "Sensitivity (real person)",
+          "alerted at 15:51:24.711"
+        ]
+      ],
+      "evidence": "5 Nov: 12-min empty-scene mission, 525 decoy frames rejected, 0 alerts; real person confirmed in 99.6 % of frames.",
+      "actions": [
+        {
+          "id": "mission",
+          "label": "Start empty-scene mission"
+        }
+      ]
+    },
+    {
+      "id": "IS1",
+      "title": "Coverage of at least 600 m2/min",
+      "owner": "AE, ICS, ME",
+      "status": "analysis",
+      "ok": false,
+      "headline": "483 m2/min by analysis (below 600)",
+      "req": "The system shall achieve a coverage rate of at least 600 m2/min during autonomous search operations.",
+      "details": [
+        [
+          "Cross-track FOV",
+          "37.3 deg (thermal, as mounted)"
+        ],
+        [
+          "Swath",
+          "20.3 m"
+        ],
+        [
+          "Lane spacing",
+          "14.18 m"
+        ],
+        [
+          "Speed needed for 600",
+          "0.88 m/s"
+        ],
+        [
+          "Ground processing",
+          "5.3 fps (every frame inspected)"
+        ]
+      ],
+      "inputs": [
+        {
+          "key": "alt_m",
+          "label": "Altitude (m AGL)",
+          "value": 30.0
+        },
+        {
+          "key": "speed_ms",
+          "label": "Speed (m/s)",
+          "value": 0.71
+        },
+        {
+          "key": "overlap",
+          "label": "Overlap (0-1)",
+          "value": 0.3
+        },
+        {
+          "key": "allowance",
+          "label": "Turn allowance (0-1)",
+          "value": 0.2
+        }
+      ],
+      "evidence": "Analysis: 25.3 m swath at 30 m AGL (45.7 deg cross-track), 17.70 m lanes, 0.71 m/s, 20 % turn allowance -> 603 m2/min. Flight verification with AE pending."
+    },
+    {
+      "id": "IS2",
+      "title": "Operation from 0 to 50 C",
+      "owner": "AE, ICS, ME",
+      "status": "met",
+      "headline": "SoC 49.2 C (max 55.0 C) at 25 C ambient, throttle-free to ~50 C",
+      "req": "The drone system shall withstand heat from 0 C to 50 C (ICS part: companion computer).",
+      "details": [
+        [
+          "Throttle flags",
+          "0x0"
+        ],
+        [
+          "SoC now / max",
+          "49.2 / 55.0 C"
+        ],
+        [
+          "Rise above ambient",
+          "30.0 C"
+        ],
+        [
+          "Predicted throttle-free up to",
+          "50.0 C ambient (throttle at 80 C)"
+        ],
+        [
+          "Pi uptime",
+          "107 min"
+        ]
+      ],
+      "inputs": [
+        {
+          "key": "ambient",
+          "label": "Ambient now (C)",
+          "value": 25.0
+        }
+      ],
+      "evidence": "5 Nov: 72 min at full load, 25 C ambient: SoC max 60.3 C, throttle flags 0x0 throughout. Upper end needs active cooling unless the prediction reaches 50 C."
+    },
+    {
+      "id": "IS3",
+      "title": "Detection at the ground station within 5 s",
+      "owner": "AE, ICS, ME",
+      "status": "met-rec",
+      "headline": "About 0.68 s from person in view to alert (limit 5 s)",
+      "req": "The system shall process and transmit detection results to the ground station within 5 s of detection.",
+      "details": [
+        [
+          "Glass to glass",
+          "0.51 s (5 Nov, clock method; film the clock on this page to repeat)"
+        ],
+        [
+          "Ground processing p95",
+          "83 ms (receive to result)"
+        ],
+        [
+          "Alert confirmation",
+          "5 frames = 0.17 s"
+        ]
+      ],
+      "evidence": "5 Nov: glass-to-glass 0.51 s mean (5 clock photos); alert about 0.7 s after a person appears."
+    }
+  ],
+  "external": [
+    {
+      "id": "C1",
+      "owner": "AE",
+      "title": "Maximum takeoff weight within 10 kg",
+      "status": "pending",
+      "evidence": ""
+    },
+    {
+      "id": "C2",
+      "owner": "AE",
+      "title": "Flights only in approved open areas, max 120 m AGL",
+      "status": "pending",
+      "evidence": ""
+    },
+    {
+      "id": "C4",
+      "owner": "ME",
+      "title": "Structure withstands 40 N impact without permanent deformation",
+      "status": "pending",
+      "evidence": ""
+    },
+    {
+      "id": "C5",
+      "owner": "AE",
+      "title": "No flight directly over crowds or dense residential areas",
+      "status": "pending",
+      "evidence": ""
+    },
+    {
+      "id": "S1",
+      "owner": "AE",
+      "title": "Hover endurance of at least 12 min at mission payload",
+      "status": "pending",
+      "evidence": ""
+    },
+    {
+      "id": "S2",
+      "owner": "AE",
+      "title": "Useful payload of at least 300 g for the sensing package",
+      "status": "pending",
+      "evidence": ""
+    },
+    {
+      "id": "S3",
+      "owner": "ME",
+      "title": "Structural safety factor of at least 1.5",
+      "status": "pending",
+      "evidence": ""
+    },
+    {
+      "id": "S8",
+      "owner": "ME",
+      "title": "Strain of primary structure at most 3 %",
+      "status": "pending",
+      "evidence": ""
+    },
+    {
+      "id": "S10",
+      "owner": "ME",
+      "title": "Camera mount cuts transmitted vibration by at least 50 %",
+      "status": "pending",
+      "evidence": ""
+    },
+    {
+      "id": "IS4",
+      "owner": "AE, ICS, ME",
+      "title": "Link range (25 km struck by the team; revised wording pending)",
+      "status": "pending",
+      "evidence": ""
+    }
+  ],
+  "missions": [],
+  "dropout_tests": [],
+  "tamper_test": {
+    "state": "idle",
+    "msg": "",
+    "sent": 0,
+    "rejected": null
+  }
+}

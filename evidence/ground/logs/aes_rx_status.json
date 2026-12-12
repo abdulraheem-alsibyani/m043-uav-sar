@@ -1,0 +1,1 @@
+{"mode": "rx", "cipher": "AES-256-GCM", "key_bits": 256, "updated": 1794839930.0910752, "streams": {"RGB": {"packets_total": 186374, "auth_fail_total": 0}, "THERMAL": {"packets_total": 56322, "auth_fail_total": 0}, "TELEM": {"packets_total": 0, "auth_fail_total": 0}}}
